@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E1726">
+<title>창업레이더 · 가맹 모집 성과 추적 제안서</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 rx=%229%22 fill=%22%230E1726%22/%3E%3Ccircle cx=%2220%22 cy=%2220%22 r=%2211%22 fill=%22none%22 stroke=%22%23FFFFFF%22 stroke-opacity=%22.28%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M20 20 L31 10%22 stroke=%22%232F5BFF%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2225.6%22 cy=%2214.8%22 r=%223%22 fill=%22%232F5BFF%22/%3E%3C/svg%3E">
+<meta name="description" content="프랜차이즈 가맹 모집 광고의 매체·키워드·이탈·상담 DB를 실시간으로 추적하는 창업레이더 B2B 제안서">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/fonts/pretendard.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-mode="customer">
+
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<div class="app">
+
+  <!-- ===================== 사이드바 ===================== -->
+  <aside class="sidebar" id="sidebar" aria-label="제안서 목차">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="17.5" stroke="currentColor" stroke-opacity=".22" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="11.5" stroke="currentColor" stroke-opacity=".34" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="5.5" stroke="currentColor" stroke-opacity=".5" stroke-width="1.5"/>
+          <path d="M20 20 L33.5 9.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="27.5" cy="14.5" r="3.1" fill="#2F5BFF"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>창업레이더</strong>
+        <span>Franchise DB Radar</span>
+      </span>
+    </div>
+
+    <div class="doc-meta">
+      <span class="doc-tag">B2B 제안서</span>
+      <p class="doc-title">가맹 모집 성과 추적<br>대시보드 · 과금 설계</p>
+      <p class="doc-sub">2026.12 · v1.0 · 대표님 보고용</p>
+    </div>
+
+    <div class="ver-switch">
+      <div class="ver-switch-top">
+        <span class="ver-switch-label">제안 버전</span>
+        <span class="ver-switch-pick" id="verPick">베이직</span>
+      </div>
+      <div class="ver-seg" role="group" aria-label="제안 버전 선택">
+        <button class="ver-btn is-active" data-version-btn="basic" aria-pressed="true">
+          <span class="ver-name">베이직</span>
+          <span class="ver-price">구독형</span>
+        </button>
+        <button class="ver-btn" data-version-btn="premium" aria-pressed="false">
+          <span class="ver-name">프리미엄</span>
+          <span class="ver-price">성과형</span>
+        </button>
+      </div>
+      <p class="ver-note" id="verNote">추적 대시보드 · 이탈 진단 중심</p>
+    </div>
+
+    <nav class="nav" aria-label="제안서 섹션">
+      <button class="nav-item is-active" data-target="overview" role="tab" aria-selected="true" aria-controls="panel-overview" id="tab-overview">
+        <span class="nav-num">01</span>
+        <span class="nav-body">
+          <span class="nav-label">제안 요약</span>
+          <span class="nav-sub">핵심 가치 · 비교</span>
+        </span>
+        <svg class="nav-icon" viewBox="0 0 22 22" aria-hidden="true"><rect x="3.2" y="3.2" width="6.6" height="6.6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="12.2" y="3.2" width="6.6" height="6.6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3.2" y="12.2" width="6.6" height="6.6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="12.2" y="12.2" width="6.6" height="6.6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <button class="nav-item" data-target="pain" role="tab" aria-selected="false" aria-controls="panel-pain" id="tab-pain">
+        <span class="nav-num">02</span>
+        <span class="nav-body">
+          <span class="nav-label">시장 진단</span>
+          <span class="nav-sub">3대 블랙박스</span>
+        </span>
+        <svg class="nav-icon" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3.6 19.4 18H2.6L11 3.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M11 8.6v4.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="11" cy="15.6" r=".95" fill="currentColor"/></svg>
+      </button>
+      <button class="nav-item" data-target="solution" role="tab" aria-selected="false" aria-controls="panel-solution" id="tab-solution">
+        <span class="nav-num">03</span>
+        <span class="nav-body">
+          <span class="nav-label">추적 설계</span>
+          <span class="nav-sub">4단계 · 유효 DB</span>
+        </span>
+        <svg class="nav-icon" viewBox="0 0 22 22" aria-hidden="true"><circle cx="5.2" cy="5.4" r="2.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16.8" cy="5.4" r="2.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="5.2" cy="16.6" r="2.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16.8" cy="16.6" r="2.1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7.3 5.4h7.4M5.2 7.5v6.9M16.8 7.5v6.9M7.3 16.6h7.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <button class="nav-item" data-target="pricing" role="tab" aria-selected="false" aria-controls="panel-pricing" id="tab-pricing">
+        <span class="nav-num">04</span>
+        <span class="nav-body">
+          <span class="nav-label">과금 · 견적</span>
+          <span class="nav-sub">3안 · 시뮬레이터</span>
+        </span>
+        <svg class="nav-icon" viewBox="0 0 22 22" aria-hidden="true"><rect x="4.2" y="2.8" width="13.6" height="16.4" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6.9" y="5.4" width="8.2" height="3.4" rx="1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7.4 12.2h1.4M10.3 12.2h1.4M13.2 12.2h1.4M7.4 15.2h1.4M10.3 15.2h1.4M13.2 15.2h1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <button class="nav-item" data-target="roadmap" role="tab" aria-selected="false" aria-controls="panel-roadmap" id="tab-roadmap">
+        <span class="nav-num">05</span>
+        <span class="nav-body">
+          <span class="nav-label">도입 일정</span>
+          <span class="nav-sub">1주 구축</span>
+        </span>
+        <svg class="nav-icon" viewBox="0 0 22 22" aria-hidden="true"><rect x="3.4" y="4.6" width="15.2" height="14" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.4 9h15.2M7.2 2.9v3.3M14.8 2.9v3.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6.6 12.6l1.7 1.7 3-3.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="nav-item" data-target="faq" role="tab" aria-selected="false" aria-controls="panel-faq" id="tab-faq">
+        <span class="nav-num">06</span>
+        <span class="nav-body">
+          <span class="nav-label">예상 질문</span>
+          <span class="nav-sub">반론 대응 5종</span>
+        </span>
+        <svg class="nav-icon" viewBox="0 0 22 22" aria-hidden="true"><path d="M4.2 5.4c0-1 .8-1.8 1.8-1.8h10c1 0 1.8.8 1.8 1.8v7.6c0 1-.8 1.8-1.8 1.8H9.6l-3.9 3v-3H6c-1 0-1.8-.8-1.8-1.8V5.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.1 7.6h5.8M8.1 10.4h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a class="side-cta" href="https://feelcow-dotcom.github.io/RCS/" target="_blank" rel="noopener">
+        <span class="side-cta-dot" aria-hidden="true"></span>
+        <span>
+          <strong>실시간 데모 열기</strong>
+          <small>feelcow-dotcom.github.io/RCS</small>
+        </span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 10.5l5-5M6.2 5.5h4.3v4.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p class="side-hint"><kbd>←</kbd><kbd>→</kbd> 섹션 이동 · <kbd>1</kbd>–<kbd>6</kbd> 바로 가기</p>
+    </div>
+  </aside>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <!-- ===================== 메인 ===================== -->
+  <div class="main-wrap">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-btn" id="menuBtn" aria-label="목차 열기" aria-expanded="false" aria-controls="sidebar">
+          <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3.5 6.5h15M3.5 11h15M3.5 15.5h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+        <div class="crumb">
+          <span class="crumb-doc">가맹 모집 성과 추적 제안</span>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span class="crumb-here" id="crumbHere">01 제안 요약</span>
+          <span class="ver-chip" id="verChip">베이직</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="mode-toggle" role="group" aria-label="보기 모드">
+          <button class="mode-btn is-active" data-mode-btn="customer" aria-pressed="true" aria-label="고객 제안 모드로 보기" title="고객 제안 모드">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 8s2.3-4 6.2-4 6.2 4 6.2 4-2.3 4-6.2 4S1.8 8 1.8 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="8" r="1.9" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+            <span>고객 제안</span>
+          </button>
+          <button class="mode-btn" data-mode-btn="sales" aria-pressed="false" aria-label="영업자 모드로 보기 (피치·반론 대응 포함)" title="영업자 모드">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.9l1.7 3.7 4 .5-2.9 2.8.7 4-3.5-2-3.5 2 .7-4L2.3 6.1l4-.5L8 1.9z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+            <span>영업자</span>
+          </button>
+        </div>
+        <a class="demo-btn" href="https://feelcow-dotcom.github.io/RCS/" target="_blank" rel="noopener">
+          <span>창업레이더 실시간 데모</span>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 10.5l5-5M6.2 5.5h4.3v4.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <div class="mode-flag" id="modeFlag" hidden>
+      <svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 5.4v4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="12.3" r=".95" fill="currentColor"/></svg>
+      <p><strong>영업자 모드</strong> — 30초 후킹·3단 피치와 반론 대응 화법이 함께 표시됩니다. 대표님께 보여 드릴 때는 <b>고객 제안 모드</b>로 전환하세요.</p>
+    </div>
+
+    <div class="chips" role="tablist" aria-label="섹션 바로가기">
+      <button class="chip is-active" data-target="overview" role="tab" aria-selected="true">01 요약</button>
+      <button class="chip" data-target="pain" role="tab" aria-selected="false">02 진단</button>
+      <button class="chip" data-target="solution" role="tab" aria-selected="false">03 추적</button>
+      <button class="chip" data-target="pricing" role="tab" aria-selected="false">04 견적</button>
+      <button class="chip" data-target="roadmap" role="tab" aria-selected="false">05 일정</button>
+      <button class="chip" data-target="faq" role="tab" aria-selected="false">06 질문</button>
+    </div>
+
+    <main id="main" class="main">
+
+      <!-- ============ 01 OVERVIEW ============ -->
+      <section class="panel is-active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" data-panel="overview">
+        <div class="panel-head">
+          <p class="eyebrow">제안 요약 · PROPOSAL 2026.12</p>
+          <h1>광고비만 태우는 대행이 아니라,<br>자금과 지역이 검증된 예비 점주와<br><em>계약 전환</em>을 추적합니다.</h1>
+          <p class="lead">네이버·구글·메타·당근 어디서, 어떤 키워드로, 어느 시간대에 예비 점주가 들어오는지. <br class="br-desk">그리고 그 문의가 실제 가맹 계약까지 갔는지 — 한 화면에서 확인합니다.</p>
+        </div>
+
+        <section class="block block-first ver-block">
+          <div class="block-head">
+            <div>
+              <h2 class="block-h2">이 제안서는 두 가지 버전으로 열립니다</h2>
+              <p class="block-sub">대표님 상황에 맞는 쪽을 눌러 주세요. 아래 범위·견적·시뮬레이터가 그 버전 기준으로 바뀝니다.</p>
+            </div>
+            <span class="pill pill-tag">버전 선택</span>
+          </div>
+
+          <div class="ver-cards">
+            <button class="ver-card is-active" data-version-btn="basic" aria-pressed="true">
+              <span class="ver-card-head">
+                <span class="ver-card-name">베이직 <em>Basic</em></span>
+                <span class="ver-card-tag">데이터 도입</span>
+              </span>
+              <span class="ver-card-line">“먼저 <b>보이게</b> 만든다”</span>
+              <span class="ver-card-price">월 <b>80~150만 원</b></span>
+              <span class="ver-card-price-sub">초기 세팅 100~150만 원 · 3개월 약정 시 50% 할인 또는 면제</span>
+              <span class="ver-card-for">내부 상담·마케팅 인력이 있고, <b>매체는 지금처럼 직접 돌리면서</b> 투명한 대시보드부터 도입하려는 본사</span>
+              <span class="ver-card-list">
+                <span>실시간 추적 대시보드</span>
+                <span>UTM · JS 스크립트 세팅</span>
+                <span>매체별 효율 · 이탈 진단 리포트</span>
+                <span>상담 엑셀 연동 (6개 항목)</span>
+              </span>
+              <span class="ver-card-check" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M3.4 8.4l3.1 3.1 6.1-6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+
+            <button class="ver-card" data-version-btn="premium" aria-pressed="false">
+              <span class="ver-card-head">
+                <span class="ver-card-name">프리미엄 <em>Premium</em></span>
+                <span class="ver-card-tag acc">풀 케어</span>
+              </span>
+              <span class="ver-card-line">“<b>늘리고</b>, 계약까지 간다”</span>
+              <span class="ver-card-price">월 <b>60~80만 원</b> + 성과</span>
+              <span class="ver-card-price-sub">유효 DB 1건당 3~5만 원 · 30건 돌파 시 +100만 원 · 가맹비 쉐어 20~50%</span>
+              <span class="ver-card-for">전담 인력 없이 <b>유효 DB 3배(10→30건)</b>와 가맹 계약 전환까지 한 번에 맡기려는 본사</span>
+              <span class="ver-card-list">
+                <span>베이직 전체 포함</span>
+                <span>콘텐츠 개발 · 키워드 매핑</span>
+                <span>상세페이지 구간별 개선</span>
+                <span>매체 광고 운영 최적화</span>
+                <span>1차 해피콜 · 미팅 세팅 <i>(옵션)</i></span>
+              </span>
+              <span class="ver-card-check" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M3.4 8.4l3.1 3.1 6.1-6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <div class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">매체비 마진</span>
+              <span class="kpi-tag good"><span class="dot"></span>본사 직결제</span>
+            </div>
+            <p class="kpi-value">0<span class="unit">%</span></p>
+            <p class="kpi-desc">광고비는 본사 카드로 매체에 직접 결제. 대행 수수료 <b>15~20%</b>를 떼지 않습니다.</p>
+            <p class="kpi-foot">월 광고비 300만 원 기준 <b>월 45만 원</b> 절감</p>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">유효 DB 추적</span>
+              <span class="kpi-tag"><span class="dot live"></span>실시간</span>
+            </div>
+            <p class="kpi-value">실시간<span class="unit">CPL</span></p>
+            <p class="kpi-desc">매체·키워드·시간대별로 비용과 DB를 붙여 <b>DB 1건당 단가</b>를 바로 계산합니다.</p>
+            <p class="kpi-foot">매체 API 수집 주기 <b>10~30분</b></p>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">상담 엑셀 연동</span>
+              <span class="kpi-tag">6개 필수 항목</span>
+            </div>
+            <p class="kpi-value">100<span class="unit">%</span></p>
+            <p class="kpi-desc">쓰시던 상담 엑셀 양식 그대로. 자금·지역·월세·수익이 대시보드에 자동 반영됩니다.</p>
+            <p class="kpi-foot">상담 폼은 <b>숨김 필드 8개</b>만 추가</p>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">목표 유효 DB</span>
+              <span class="kpi-tag acc">3개월</span>
+            </div>
+            <p class="kpi-value">3<span class="unit">배</span></p>
+            <p class="kpi-desc">월 평균 10건 수준의 유효 DB를 <b>30건</b>까지 끌어올리는 것을 목표로 설계합니다.</p>
+            <p class="kpi-foot">10건 → <b>30건</b> · 매체 재배분 기준</p>
+          </article>
+        </div>
+
+        <div class="ver-banner">
+          <span class="ver-banner-lead">지금 보고 계신 버전</span>
+          <b class="ver-banner-name" id="verBannerName">베이직</b>
+          <span class="ver-banner-desc" id="verBannerDesc">추적 대시보드 + UTM·JS 세팅 + 매체별 효율·이탈 진단 리포트 · 월 80~150만 원</span>
+          <button class="ver-banner-swap" id="verSwapBtn" type="button">프리미엄으로 보기 →</button>
+        </div>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>기존 대행사와 무엇이 다른가</h2>
+              <p class="block-sub">같은 광고비를 쓰더라도, 남는 것이 다릅니다.</p>
+            </div>
+            <span class="pill">비교 · 6개 항목</span>
+          </div>
+
+          <div class="table-wrap">
+            <table class="cmp-table">
+              <thead>
+                <tr>
+                  <th scope="col" class="col-k">구분</th>
+                  <th scope="col">기존 일반 대행사</th>
+                  <th scope="col" class="col-us">창업레이더</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">수수료 구조</th>
+                  <td>광고비의 15~20%<span class="cell-note">월 최소 60~100만 원</span></td>
+                  <td class="us">매체비 <b>마진 0%</b> + 대시보드 구독·성과 연동<span class="cell-note">본사 카드 직결제</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">DB 기준</th>
+                  <td>단순 리드 건수<span class="cell-note">2.7만~8만 원 / 건</span></td>
+                  <td class="us"><b>자금·지역 검증 유효 DB</b><span class="cell-note">8만~15만 원 상당 / 건</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">리포트</th>
+                  <td>월 1회 엑셀·캡처<span class="cell-note">다음 달에야 확인</span></td>
+                  <td class="us"><b>실시간 대시보드</b><span class="cell-note">매체·키워드·상담 통합</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">이탈 분석</th>
+                  <td>미제공<span class="cell-note">어디서 나가는지 모름</span></td>
+                  <td class="us"><b>페이지별 체류·이탈 구간</b><span class="cell-note">개선 순서가 정해짐</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">상담 데이터</th>
+                  <td>대행사와 단절<span class="cell-note">엑셀은 본사에만</span></td>
+                  <td class="us"><b>상담 엑셀 자동 연동</b><span class="cell-note">자금·지역·월세·수익</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">이해관계</th>
+                  <td>광고비를 많이 쓸수록 대행사 수익 증가</td>
+                  <td class="us"><b>유효 DB·계약이 늘어야</b> 수익 증가</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>버전별 포함 범위 전체 비교</h2>
+              <p class="block-sub">베이직은 ‘데이터를 보이게’, 프리미엄은 ‘늘리는 실행까지’ 포함합니다.</p>
+            </div>
+            <span class="pill" id="scopePill">베이직 기준</span>
+          </div>
+
+          <div class="table-wrap">
+            <table class="scope-table" id="scopeTable">
+              <thead>
+                <tr>
+                  <th scope="col" class="col-k">제공 범위</th>
+                  <th scope="col" data-ver-col="basic">베이직</th>
+                  <th scope="col" data-ver-col="premium">프리미엄</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">실시간 추적 대시보드</th><td data-ver-col="basic"><span class="mk yes">포함</span></td><td data-ver-col="premium"><span class="mk yes">포함</span></td></tr>
+                <tr><th scope="row">UTM · JS 추적 스크립트 세팅</th><td data-ver-col="basic"><span class="mk yes">포함</span></td><td data-ver-col="premium"><span class="mk yes">포함</span></td></tr>
+                <tr><th scope="row">상담 엑셀 연동 · 유효 DB 판정</th><td data-ver-col="basic"><span class="mk yes">포함</span></td><td data-ver-col="premium"><span class="mk yes">포함</span></td></tr>
+                <tr><th scope="row">매체별 효율 · 이탈 진단 리포트</th><td data-ver-col="basic"><span class="mk yes">월 2회</span></td><td data-ver-col="premium"><span class="mk yes">실시간 + 주간 미팅</span></td></tr>
+                <tr><th scope="row">콘텐츠 개발 · 키워드 매핑</th><td data-ver-col="basic"><span class="mk no">미포함</span></td><td data-ver-col="premium"><span class="mk yes">포함</span></td></tr>
+                <tr><th scope="row">상세페이지 구간별 개선</th><td data-ver-col="basic"><span class="mk part">진단까지</span></td><td data-ver-col="premium"><span class="mk yes">개선까지</span></td></tr>
+                <tr><th scope="row">매체 광고 운영 · 입찰 최적화</th><td data-ver-col="basic"><span class="mk part">본사 직접</span></td><td data-ver-col="premium"><span class="mk yes">대행</span></td></tr>
+                <tr><th scope="row">1차 해피콜 · 미팅 세팅</th><td data-ver-col="basic"><span class="mk no">미포함</span></td><td data-ver-col="premium"><span class="mk yes">옵션</span></td></tr>
+                <tr><th scope="row">가맹 계약 전환 추적</th><td data-ver-col="basic"><span class="mk part">데이터 확인</span></td><td data-ver-col="premium"><span class="mk yes">정산까지 연동</span></td></tr>
+                <tr class="scope-foot"><th scope="row">과금 모델</th><td data-ver-col="basic">① 기본 정찰형</td><td data-ver-col="premium">② 성장 인센티브형 · ③ 가맹 성사 쉐어형</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="scope-note" id="scopeNote">베이직은 <b>성과 쉐어가 없습니다.</b> 초기 세팅비와 월 구독료만 청구되고, 광고비는 본사 카드로 매체에 직결제됩니다.</p>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>제안 구조 한눈에</h2>
+              <p class="block-sub">진단 → 추적 설계 → 과금 → 일정 순서로 이어집니다.</p>
+            </div>
+          </div>
+          <div class="path-grid">
+            <button class="path-card" data-target="pain">
+              <span class="path-num">02</span>
+              <strong>시장 진단</strong>
+              <p>1.37만 개 본사 중 74.4%가 10개 미만. 왜 데이터가 안 보이는지.</p>
+              <span class="path-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="path-card" data-target="solution">
+              <span class="path-num">03</span>
+              <strong>추적 설계</strong>
+              <p>UTM → JS → 상담 엑셀 → 매체 광고비 API. 4단계로 끊긴 고리를 잇습니다.</p>
+              <span class="path-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="path-card" data-target="pricing">
+              <span class="path-num">04</span>
+              <strong>과금 · 견적</strong>
+              <p>정찰형 · 성장 인센티브형 · 가맹 성사 쉐어형. 슬라이더로 바로 계산.</p>
+              <span class="path-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============ 02 PAIN ============ -->
+      <section class="panel" id="panel-pain" role="tabpanel" aria-labelledby="tab-pain" data-panel="pain" hidden>
+        <div class="panel-head">
+          <p class="eyebrow">시장 진단 · PROBLEM</p>
+          <h2>돈은 나가는데,<br>어디서 새는지 보이지 않습니다.</h2>
+          <p class="lead">대부분의 프랜차이즈 본사는 마케팅·데이터 전담 인력 없이 <br class="br-desk">대행사 보고서 한 장에 월 수백만 원을 맡기고 있습니다.</p>
+        </div>
+
+        <div class="stat-strip">
+          <div class="stat">
+            <p class="stat-value">1.37<span class="unit">만</span></p>
+            <p class="stat-label">국내 가맹 브랜드(본사) 수</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">74.4<span class="unit">%</span></p>
+            <p class="stat-label">가맹점 10개 미만 소규모 본사</p>
+          </div>
+          <div class="stat">
+            <p class="stat-value">1<span class="unit">회</span></p>
+            <p class="stat-label">일반 대행사의 성과 확인 주기 (월 1회)</p>
+          </div>
+        </div>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>가맹 본사 규모 분포</h2>
+              <p class="block-sub">소규모 본사일수록 전담 인력이 없어, 데이터 없이 광고비만 집행됩니다.</p>
+            </div>
+            <span class="pill">전체 브랜드 기준</span>
+          </div>
+          <div class="scale-card">
+            <div class="segbar" role="img" aria-label="가맹점 10개 미만 74.4퍼센트, 10개 이상 25.6퍼센트">
+              <span class="seg seg-a" style="width:74.4%"><b>74.4%</b></span>
+              <span class="seg seg-b" style="width:25.6%"><b>25.6%</b></span>
+            </div>
+            <div class="seglegend">
+              <span><i class="lg lg-a"></i>가맹점 10개 미만</span>
+              <span><i class="lg lg-b"></i>가맹점 10개 이상</span>
+            </div>
+            <p class="scale-note">가맹점 10개 미만 본사는 마케팅 전담 인력이 거의 없어, <b>“어디서 유효한 창업자가 오는지”</b>를 확인할 방법 자체가 없습니다.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>3대 블랙박스</h2>
+              <p class="block-sub">비용은 청구서로 보이지만, 성과는 보이지 않습니다.</p>
+            </div>
+          </div>
+          <div class="blackbox-grid">
+            <article class="bb">
+              <div class="bb-head">
+                <span class="bb-num">01</span>
+                <svg class="bb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 12h3.1l2.2-5.2 3.4 10.4 2.6-6.2 1.7 3h3.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>매체별 효율 불투명</h3>
+              <p>네이버·구글·메타·당근 중 어디서 ‘돈 있는 점주’가 오는지 모른 채, 월말 보고서를 기다립니다.</p>
+              <p class="bb-now"><span>지금</span> 매체를 바꿀 근거 없이 예산만 유지</p>
+            </article>
+            <article class="bb">
+              <div class="bb-head">
+                <span class="bb-num">02</span>
+                <svg class="bb-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.6h16v10.2H13l-4 4v-4H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.4 8.2l7.2 3.3-7.2 3.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>상세페이지 이탈 구간 미확인</h3>
+              <p>창업비용 페이지에서 나가는지, 수익성 페이지에서 멈추는지 알 수 없어 개선 순서를 정하지 못합니다.</p>
+              <p class="bb-now"><span>지금</span> 홈페이지 개편은 감으로 진행</p>
+            </article>
+            <article class="bb">
+              <div class="bb-head">
+                <span class="bb-num">03</span>
+                <svg class="bb-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.6" y="4.4" width="16.8" height="15.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 9.2h16.8M9 9.2v10.4M12.6 12.6h4.4M12.6 15.8h2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <h3>상담 엑셀과 광고 데이터 단절</h3>
+              <p>상담사가 적은 가용자금·희망지역이 광고 데이터와 이어지지 않아, 돈 없는 문의가 쏟아져도 어느 키워드를 꺼야 할지 모릅니다.</p>
+              <p class="bb-now"><span>지금</span> 허수 문의가 와도 키워드·소재를 그대로 유지</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>지금의 데이터 흐름</h2>
+              <p class="block-sub">네 단계 중 세 단계가 끊겨 있습니다.</p>
+            </div>
+          </div>
+          <div class="flow-card">
+            <div class="flow-row">
+              <div class="flow-node">
+                <span class="flow-k">광고 집행</span>
+                <span class="flow-v">네이버 · 구글 · 메타 · 당근</span>
+              </div>
+              <span class="flow-link" aria-hidden="true"></span>
+              <div class="flow-node is-gap">
+                <span class="flow-k">유입 · 이탈</span>
+                <span class="flow-v"><b>?</b> 어느 페이지에서 나가는지</span>
+              </div>
+              <span class="flow-link is-dashed" aria-hidden="true"></span>
+              <div class="flow-node is-gap">
+                <span class="flow-k">상담 엑셀</span>
+                <span class="flow-v"><b>?</b> 자금·지역이 광고와 단절</span>
+              </div>
+              <span class="flow-link is-dashed" aria-hidden="true"></span>
+              <div class="flow-node is-gap">
+                <span class="flow-k">가맹 계약</span>
+                <span class="flow-v"><b>?</b> 어느 채널이 계약으로 갔는지</span>
+              </div>
+            </div>
+            <p class="flow-foot">청구서에는 광고비만 남고, <b>“어디서 와서 어디서 나갔는지”</b>는 남지 않습니다.</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>관리 전 vs 관리 후</h2>
+              <p class="block-sub">같은 광고비를 쓰고도 남는 것이 이만큼 달라집니다. <b>가맹 본사 기준 예시 시나리오</b>입니다.</p>
+            </div>
+            <span class="pill">예시 시나리오</span>
+          </div>
+
+          <div class="ba">
+            <article class="ba-card ba-before">
+              <div class="ba-top">
+                <span class="ba-tag">관리 전</span>
+                <span class="ba-state">감으로 운영</span>
+              </div>
+              <h3>매체별 기본 세팅 · 월말 보고서</h3>
+              <ul class="ba-list">
+                <li><span>매체 세팅</span><b>4개 매체 기본 세팅</b></li>
+                <li><span>예산 배분</span><b>전월 답습 · 감</b></li>
+                <li><span>유입 분석</span><b>키워드·시간대 구분 없음</b></li>
+                <li><span>이탈 구간</span><b>파악 불가</b></li>
+                <li><span>상담 엑셀</span><b>광고 데이터와 단절</b></li>
+                <li><span>허수 DB</span><b>걸러내지 못함</b></li>
+              </ul>
+              <div class="ba-result">
+                <div><span>월 유효 DB</span><b>10건</b></div>
+                <div><span>DB 1건당</span><b>30만 원</b></div>
+              </div>
+            </article>
+
+            <div class="ba-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5L19.5 12l-6 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <article class="ba-card ba-after">
+              <div class="ba-top">
+                <span class="ba-tag">관리 후</span>
+                <span class="ba-state on"><span class="dot live"></span>실시간 추적</span>
+              </div>
+              <h3>창업레이더 대시보드 기준 운영</h3>
+              <ul class="ba-list">
+                <li><span>매체 세팅</span><b>매체별 UTM · JS 추적</b></li>
+                <li><span>예산 배분</span><b>유효 DB 나오는 매체로 재배분</b></li>
+                <li><span>유입 분석</span><b>키워드 · 시간대별 CPL</b></li>
+                <li><span>이탈 구간</span><b>상위 이탈 페이지 우선 개선</b></li>
+                <li><span>상담 엑셀</span><b>자금 · 지역 자동 연동</b></li>
+                <li><span>허수 DB</span><b>허수 매체 · 소재 즉시 차단</b></li>
+              </ul>
+              <div class="ba-result is-after">
+                <div><span>월 유효 DB</span><b>30건</b></div>
+                <div><span>DB 1건당</span><b>10만 원</b></div>
+                <span class="ba-delta">DB 3배 · 건당 67% 절감</span>
+              </div>
+            </article>
+          </div>
+          <p class="ba-note">광고비 월 300만 원을 그대로 쓰는 조건에서의 <b>목표 시나리오(3개월)</b>입니다. 실제 결과는 업종·지역·소재에 따라 달라지므로, 계약 전에 현재 DB와 비교 기준을 함께 정합니다.</p>
+        </section>
+      </section>
+
+      <!-- ============ 03 SOLUTION ============ -->
+      <section class="panel" id="panel-solution" role="tabpanel" aria-labelledby="tab-solution" data-panel="solution" hidden>
+        <div class="panel-head">
+          <p class="eyebrow">추적 설계 · SOLUTION</p>
+          <h2>끊긴 네 단계를 이어 붙입니다.</h2>
+          <p class="lead">기존 홈페이지와 상담 엑셀을 그대로 두고, 추적 스크립트 한 줄과 파라미터 규칙만 더합니다.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-head">
+              <span class="step-no">STEP 01</span>
+              <span class="step-tag">광고 세팅</span>
+            </div>
+            <h3>매체별 UTM 파라미터 표준화</h3>
+            <p>모든 랜딩 URL을 같은 규칙으로 통일해야 대시보드에서 한 번에 묶입니다.</p>
+            <ul class="step-list">
+              <li>매체·캠페인·키워드·소재 식별자 부여</li>
+              <li>네이버 자동 파라미터 <code>n_keyword</code>까지 수집</li>
+              <li>구글·메타 클릭 ID(<code>gclid</code>·<code>fbclid</code>) 보존</li>
+            </ul>
+            <div class="code-line"><span>utm_source</span>=naver&amp;utm_medium=cpc&amp;utm_campaign=2612_창업_메인</div>
+          </article>
+
+          <article class="step">
+            <div class="step-head">
+              <span class="step-no">STEP 02</span>
+              <span class="step-tag">랜딩 추적</span>
+            </div>
+            <h3>JS 스크립트 한 줄로 유입·이탈 수집</h3>
+            <p>방문 순간의 매체·키워드·시각을 브라우저에 저장하고, 상담 폼에 자동으로 채웁니다.</p>
+            <ul class="step-list">
+              <li>페이지별 체류 시간·이탈 구간 수집</li>
+              <li>상담 폼 숨김 필드 8개 자동 주입</li>
+              <li>오가닉 유입은 referrer로 자동 분류</li>
+            </ul>
+            <p class="step-note">기존 페이지에 스크립트를 심을 수 없으면 <a href="#panel-pricing" data-jump="pricing">신규 상세페이지 제작(C안)</a>으로 전환합니다.</p>
+            <div class="code-line"><span>first_visit_hour</span> = 21 <em>// 시간대별 히트맵 근거</em></div>
+          </article>
+
+          <article class="step">
+            <div class="step-head">
+              <span class="step-no">STEP 03</span>
+              <span class="step-tag">상담 DB 통합</span>
+            </div>
+            <h3>쓰시던 엑셀을 그대로 연결</h3>
+            <p>상담사가 입력한 내용이 대시보드에 바로 쌓여, 유효 DB 기준으로 다시 계산됩니다.</p>
+            <ul class="step-list">
+              <li>필수 6항목: 창업형태·가용자금·희망지역·희망월세·보증금·예상수익</li>
+              <li>첫 통화일·계약일 기록 → 전환 기간 산출</li>
+              <li>본사 담당자 검증 체크 한 번으로 유효/허수 구분</li>
+            </ul>
+            <div class="code-line"><span>유효 DB</span> = 통화 연결 + 자금 기준 충족</div>
+          </article>
+
+          <article class="step">
+            <div class="step-head">
+              <span class="step-no">STEP 04</span>
+              <span class="step-tag">광고비 매칭</span>
+            </div>
+            <h3>매체 광고비 API로 실시간 CPL</h3>
+            <p>클라이언트 스크립트만으로는 광고비를 알 수 없습니다. 매체 관리자 API에서 비용을 받아 DB와 붙입니다.</p>
+            <ul class="step-list">
+              <li>네이버 검색광고 · Meta Marketing · Google Ads API</li>
+              <li>당근 비즈니스 리포트 CSV 자동 수집</li>
+              <li><code>utm_campaign</code> 기준 매칭 → DB 1건당 단가</li>
+            </ul>
+            <div class="code-line"><span>CPL</span> = 소진 광고비 ÷ 유효 DB 건수</div>
+          </article>
+
+          <article class="step step-premium" data-show="premium">
+            <div class="step-head">
+              <span class="step-no">STEP 05</span>
+              <span class="step-tag">콘텐츠 · 키워드</span>
+            </div>
+            <h3>광고 소재 · 상세페이지 콘텐츠 개발</h3>
+            <p>유효 DB가 나오는 키워드를 뽑아 소재와 상세페이지 구성까지 다시 짭니다.</p>
+            <ul class="step-list">
+              <li>창업 키워드 발굴·매핑 (지역 × 업종 × 자본금)</li>
+              <li>가맹 모집 소재 카피 · 이미지 기획</li>
+              <li>정보공개서와 어긋나지 않는 표현 검수</li>
+            </ul>
+            <div class="code-line"><span>키워드</span> 소자본 창업 · 국밥 창업 · 지역별 가맹</div>
+          </article>
+
+          <article class="step step-premium" data-show="premium">
+            <div class="step-head">
+              <span class="step-no">STEP 06</span>
+              <span class="step-tag">운영 · 전환</span>
+            </div>
+            <h3>구간별 개선 · 매체 운영 · 미팅 세팅</h3>
+            <p>이탈 구간을 고치고, 예산을 유효 채널로 옮기고, 계약 직전 미팅까지 세팅합니다.</p>
+            <ul class="step-list">
+              <li>이탈 상위 구간 A/B 개선 (주 1회)</li>
+              <li>매체 입찰·예산 재배분 (주간 최적화)</li>
+              <li>1차 해피콜로 자금 검증 → 미팅 확정 (옵션)</li>
+            </ul>
+            <div class="code-line"><span>목표</span> 유효 DB 10건 → 30건 · 계약 전환 추적</div>
+          </article>
+        </div>
+
+        <div class="premium-teaser" data-show="basic">
+          <div>
+            <p class="teaser-eyebrow">프리미엄에서 두 단계가 더 붙습니다</p>
+            <h3>콘텐츠 개발 · 키워드 매핑 → 상세페이지 개선 · 매체 운영 · 미팅 세팅</h3>
+            <p>베이직이 ‘보이게’ 하는 단계라면, 프리미엄은 그 데이터를 근거로 <b>유효 DB를 3배로 늘리고 계약까지</b> 끌고 갑니다. 지금 화면은 베이직 기준입니다.</p>
+          </div>
+          <button class="link-btn solid" type="button" data-version-btn="premium">프리미엄으로 보기</button>
+        </div>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>단순 리드 vs 유효 DB</h2>
+              <p class="block-sub">건수가 아니라, 계약으로 이어질 수 있는 문의만 셉니다.</p>
+            </div>
+            <span class="pill">정산 기준</span>
+          </div>
+          <div class="vs-grid">
+            <div class="vs-card">
+              <p class="vs-tag">단순 리드</p>
+              <p class="vs-title">이름 + 연락처</p>
+              <ul class="vs-list">
+                <li>허수·결번·장난 문의 포함</li>
+                <li>건당 2.7만~8만 원</li>
+                <li>대표님이 다시 걸러내야 함</li>
+                <li>계약 전환은 확인 불가</li>
+              </ul>
+            </div>
+            <div class="vs-card is-us">
+              <p class="vs-tag">유효 DB · 창업레이더</p>
+              <p class="vs-title">자금 · 지역 · 시점이 검증된 문의</p>
+              <ul class="vs-list">
+                <li>통화 연결 + 가용자금 본사 기준 충족</li>
+                <li>6개 필수 항목이 붙은 상태</li>
+                <li>허수 매체·키워드는 즉시 차단</li>
+                <li>첫 통화 → 계약 기간까지 추적</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="field-table">
+              <thead>
+                <tr><th scope="col">수집 항목</th><th scope="col">왜 필요한가</th><th scope="col" class="col-tag">대시보드 활용</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">창업 형태</th><td>신규 / 업종변경 / 재창업 — 상담 난이도가 다릅니다.</td><td><span class="tag">세그먼트</span></td></tr>
+                <tr><th scope="row">가용 자금</th><td>본사 기준 미달 문의를 유효 DB에서 제외합니다.</td><td><span class="tag">유효 판정</span></td></tr>
+                <tr><th scope="row">희망 지역</th><td>지역별 수요 분포를 지도로 확인합니다.</td><td><span class="tag">권역 지도</span></td></tr>
+                <tr><th scope="row">희망 월세 · 보증금</th><td>상권과 예산의 현실성을 함께 봅니다.</td><td><span class="tag">예산 분포</span></td></tr>
+                <tr><th scope="row">예상 수익</th><td>기대 수익과 실제 상권 데이터의 간극을 확인합니다.</td><td><span class="tag">상담 스크립트</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>대시보드에서 실제로 보는 화면</h2>
+              <p class="block-sub">샘플 브랜드 데이터로 만든 라이브 데모입니다. 직접 눌러 확인하실 수 있습니다.</p>
+            </div>
+            <a class="link-btn" href="https://feelcow-dotcom.github.io/RCS/" target="_blank" rel="noopener">
+          실시간 데모 열기
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 10.5l5-5M6.2 5.5h4.3v4.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="preview">
+            <div class="preview-head">
+              <div class="preview-title">
+                <span class="live-dot" aria-hidden="true"></span>
+                <strong>실시간 매체 효율</strong>
+                <span class="preview-badge">샘플 데이터</span>
+              </div>
+              <span class="preview-meta">오늘 12:40 기준 · 10분 갱신</span>
+            </div>
+            <div class="preview-kpis">
+              <div><span>오늘 광고비</span><b>280<span class="u">만</span></b></div>
+              <div><span>유효 DB</span><b>25<span class="u">건</span></b></div>
+              <div><span>평균 CPL</span><b>11.2<span class="u">만</span></b></div>
+              <div><span>전일 동시간 대비</span><b class="up">+18<span class="u">%</span></b></div>
+            </div>
+            <div class="preview-rows">
+              <div class="prow prow-head"><span>매체</span><span>광고비</span><span>유효 DB</span><span>CPL</span><span class="pbar-cell">전환 비중</span></div>
+              <div class="prow"><span class="pmedia"><i class="md md-naver"></i>네이버 검색</span><span>152만</span><span>14건</span><span>10.9만</span><span class="pbar-cell"><i class="pbar" style="width:56%"></i></span></div>
+              <div class="prow"><span class="pmedia"><i class="md md-meta"></i>메타</span><span>88만</span><span>5건</span><span>17.6만</span><span class="pbar-cell"><i class="pbar" style="width:20%"></i></span></div>
+              <div class="prow"><span class="pmedia"><i class="md md-daangn"></i>당근</span><span>40만</span><span>6건</span><span>6.7만</span><span class="pbar-cell"><i class="pbar" style="width:24%"></i></span></div>
+            </div>
+            <p class="preview-foot">같은 280만 원이라도, <b>당근은 CPL 6.7만</b>·<b>메타는 17.6만</b>입니다. 이 차이가 다음 주 예산 배분을 바꿉니다.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============ 04 PRICING ============ -->
+      <section class="panel" id="panel-pricing" role="tabpanel" aria-labelledby="tab-pricing" data-panel="pricing" hidden>
+        <div class="panel-head">
+          <p class="eyebrow">과금 · 견적 · PRICING</p>
+          <h2>세 가지 중 하나를 고르십니다.</h2>
+          <p class="lead">광고비는 본사가 매체에 직접 결제하고, 저희는 <b>대시보드 운영비 + 성과</b>만 받습니다. <br class="br-desk">부담이 적은 순서대로 ① → ② → ③이며, 주력은 ②입니다.</p>
+        </div>
+
+        <section class="block block-first scale-block">
+          <div class="block-head">
+            <div>
+              <h2>대형 종합대행사 대신, 필요한 것만</h2>
+              <p class="block-sub">브랜딩·영상·SNS까지 묶는 종합대행은 <b>월 예산 500만~5,000만 원대</b>가 기본입니다. 가맹 본사에 실제로 필요한 <b>추적·대시보드·전환</b>만 뽑았습니다.</p>
+            </div>
+            <span class="pill">규모별 비교</span>
+          </div>
+
+          <div class="table-wrap">
+            <table class="scale-table">
+              <thead>
+                <tr>
+                  <th scope="col" class="col-k">구분</th>
+                  <th scope="col">대형 종합대행사</th>
+                  <th scope="col">창업레이더 베이직</th>
+                  <th scope="col">창업레이더 프리미엄</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">월 예산 규모</th>
+                  <td>500만~5,000만 원대<span class="cell-note">광고비 별도 · 최소 예산 조건</span></td>
+                  <td class="us"><b>80~150만 원</b><span class="cell-note">+ 광고비(본사 직결제)</span></td>
+                  <td class="us"><b>60~80만 원 + 성과</b><span class="cell-note">+ 광고비(본사 직결제)</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">제공 범위</th>
+                  <td>브랜딩 · 영상 · SNS · 퍼포먼스 풀서비스</td>
+                  <td class="us">추적 세팅 · 대시보드 · 이탈 진단</td>
+                  <td class="us">+ 콘텐츠 · 키워드 · 운영 · 미팅 세팅</td>
+                </tr>
+                <tr>
+                  <th scope="row">계약 형태</th>
+                  <td>장기 리테이너</td>
+                  <td class="us">월 구독 — 성과 쉐어 없음</td>
+                  <td class="us">기본료 + 성과 인센티브</td>
+                </tr>
+                <tr>
+                  <th scope="row">적합한 본사</th>
+                  <td>예산 · 인력이 큰 본사</td>
+                  <td class="us">내부 상담·마케팅 인력이 있는 본사</td>
+                  <td class="us">전담 인력 없이 3배를 노리는 본사</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="scope-note">가맹점 10개 미만 본사(전체 74.4%)가 부담 없이 시작할 수 있는 <b>최소 구성</b>으로 설계했습니다. 광고비는 본사 카드로 매체에 직접 결제되므로, <b>예산을 키워도 저희 비용은 그대로</b>입니다.</p>
+        </section>
+
+        <div class="lane-note" data-show="basic">
+          <span class="lane-tag">베이직 적용</span>          <p><b>① 기본 정찰형</b>으로 계약합니다 — 초기 세팅비 + 월 구독료. 성과 쉐어 없이 예측 가능한 고정비입니다.</p>
+        </div>
+        <div class="lane-note" data-show="premium">
+          <span class="lane-tag">프리미엄 적용</span>
+          <p><b>② DB 성장 인센티브형</b>(주력) 또는 <b>③ 가맹 성사 쉐어형</b>으로 계약합니다 — 기본료를 낮추고 성과에 붙입니다.</p>
+        </div>
+
+        <p class="cost-note">모든 패키지 공통 — <b>홈페이지·상세페이지 제작 및 콘텐츠 개발 비용은 별도</b>입니다. 아래에서 연동 방식을 먼저 정합니다.</p>
+
+        <div class="pkg-grid">
+          <article class="pkg" data-pkg-id="1" data-lane="basic">
+            <span class="pkg-ver">베이직 기본안</span>
+            <div class="pkg-head">
+              <span class="pkg-no">①</span>
+              <div>
+                <h3>기본 정찰형</h3>
+                <p class="pkg-for">가맹 모집을 막 시작한 본사 · 쉐어에 거부감이 있는 경우</p>
+              </div>
+            </div>
+            <div class="pkg-price">
+              <p><span class="pm">월</span>80<span class="u">~150만 원</span></p>
+              <p class="pkg-price-sub">초기 구축비 100~150만 원 <span class="hl">(3개월 약정 시 50% 할인 또는 면제)</span></p>
+            </div>
+            <ul class="pkg-list">
+              <li>홈페이지 UTM·JS 체류·이탈 추적 설치</li>
+              <li>상담 폼 개편 · 숨김 필드 8개</li>
+              <li>기존 상담 엑셀 · 대시보드 연동</li>
+              <li>매체 세팅 점검 · 월 2회 진단 리포트</li>
+            </ul>
+            <p class="pkg-foot">광고비는 본사 카드로 매체 직결제 · 매체 운영 대행은 옵션 · VAT 별도</p>
+          </article>
+
+          <article class="pkg is-featured" data-pkg-id="2" data-lane="premium">
+            <span class="pkg-badge">주력 추천</span>
+            <span class="pkg-ver">프리미엄 주력안</span>
+            <div class="pkg-head">
+              <span class="pkg-no">②</span>
+              <div>
+                <h3>DB 성장 인센티브형</h3>
+                <p class="pkg-for">월 10건 내외로 DB가 들어오던 본사 · “3배” 제안</p>
+              </div>
+            </div>
+            <div class="pkg-price">
+              <p><span class="pm">월</span>60<span class="u">~80만 원</span></p>
+              <p class="pkg-price-sub">기존 평균 초과 유효 DB <b>1건당 3~5만 원</b></p>
+            </div>
+            <ul class="pkg-list">
+              <li>월 기본료 = 대시보드 유지 · 추적 관리비</li>
+              <li>기존 평균(예: 월 10건) 초과분부터 건당 과금</li>
+              <li>또는 <b>월 30건(3배) 돌파 시 +100만 원</b> 보너스</li>
+              <li>초기 세팅비는 ② 선택 시 협의</li>
+            </ul>
+            <p class="pkg-foot">계약서에 <b>유효 DB 정의</b>를 먼저 명시 — 정산 분쟁 방지</p>
+          </article>
+
+          <article class="pkg" data-pkg-id="3" data-lane="premium">
+            <span class="pkg-ver">프리미엄 대안</span>
+            <div class="pkg-head">
+              <span class="pkg-no">③</span>
+              <div>
+                <h3>가맹 성사 쉐어형</h3>
+                <p class="pkg-for">광고비는 줄이고, 계약이 터질 때 크게 나누고 싶은 경우</p>
+              </div>
+            </div>
+            <div class="pkg-price">
+              <p><span class="pm">월</span>50<span class="u">만 원</span></p>
+              <p class="pkg-price-sub">가맹비 1,000만 원 기준 <b>20~30%</b> / <b>40~50%</b></p>
+            </div>
+            <ul class="pkg-list">
+              <li>본사 직접 상담·계약: 가맹비의 <b>20~30%</b> (200~300만 원)</li>
+              <li>당사 해피콜·미팅 세팅 포함: <b>40~50%</b> (400~500만 원)</li>
+              <li>자금 검증 → 계약 직전 미팅까지 세팅</li>
+              <li>50%는 세팅까지 묶을 때만 적용</li>
+            </ul>
+            <p class="pkg-foot">정산 시점(계약 서명 / 개점)을 계약서에 명시</p>
+          </article>
+        </div>
+
+        <section class="block build-block">
+          <div class="block-head">
+            <div>
+              <h2>홈페이지 연동 방식 — 제작비는 별도입니다</h2>
+              <p class="block-sub">기존 페이지에 추적 프로그램(JS)이 없거나, 구조상 그대로 쓸 수 없는 경우가 많습니다. 방식에 따라 <b>1회성 제작비</b>가 달라집니다.</p>
+            </div>
+            <span class="pill">견적에 반영됨</span>
+          </div>
+
+          <div class="build-cards" role="group" aria-label="홈페이지 연동 방식 선택">
+            <button class="build-card is-active" data-build="a" aria-pressed="true">
+              <span class="build-head"><span class="build-key">A</span><span class="build-name">기존 홈페이지 그대로 연동</span></span>
+              <span class="build-desc">지금 쓰는 페이지에 <b>추적 스크립트 1줄</b>과 상담 폼 숨김 필드만 추가합니다. 디자인·구조는 그대로 둡니다.</span>
+              <span class="build-cost"><b>추가 제작비 없음</b><i>기본 세팅에 포함</i></span>
+              <span class="build-when">적합 · 관리자 권한이 있고 폼 수정이 가능한 본사</span>
+            </button>
+
+            <button class="build-card" data-build="b" aria-pressed="false">
+              <span class="build-head"><span class="build-key">B</span><span class="build-name">기존 페이지 시스템 보완 · 개편</span></span>
+              <span class="build-desc">페이지는 살릴 수 있지만 상담 동선이 추적에 안 맞을 때 — <b>섹션 구조·폼·일부 콘텐츠</b>를 다시 만듭니다.</span>
+              <span class="build-cost"><b>참고 50~150만 원</b><i>별도 견적</i></span>
+              <span class="build-when">적합 · 디자인은 유지하되 이탈 구간을 고쳐야 하는 본사</span>
+            </button>
+
+            <button class="build-card" data-build="c" aria-pressed="false">
+              <span class="build-head"><span class="build-key">C</span><span class="build-name">신규 가맹 상세페이지 · 콘텐츠 제작</span></span>
+              <span class="build-desc">기존 페이지를 쓸 수 없을 때 — <b>가맹 모집 전용 상세페이지</b>와 소재·이미지 콘텐츠를 새로 제작합니다.</span>
+              <span class="build-cost"><b>참고 200~500만 원</b><i>별도 견적</i></span>
+              <span class="build-when">적합 · 홈페이지가 없거나 노후·구조 문제로 개편이 더 비싼 본사</span>
+            </button>
+          </div>
+          <p class="scope-note">B·C 금액은 <b>참고 시세</b>이며 현황 진단(페이지 구조·폼·보유 디자인 자산) 후 <b>별도 견적</b>으로 확정됩니다. 제작이 필요한 경우 일정에 <b>2~3주</b>가 추가되고, 월 이용료·광고비와는 별개인 <b>1회성 비용</b>입니다.</p>
+        </section>
+
+          <div class="block-head">
+            <div>
+              <h2>견적 시뮬레이터</h2>
+              <p class="block-sub">지금 쓰시는 광고비와 월평균 DB를 넣어 보세요. 기존 대행사 대비 차액이 바로 계산됩니다.</p>
+            </div>
+            <span class="pill live-pill"><span class="dot live"></span>실시간 계산</span>
+          </div>
+
+          <div class="sim">
+            <div class="sim-inputs">
+              <div class="sim-field">
+                <div class="sim-field-top">
+                  <label for="spendRange">월 광고비</label>
+                  <output id="spendOut" class="sim-val">300<span class="u">만 원</span></output>
+                </div>
+                <input type="range" id="spendRange" min="100" max="1000" step="10" value="300" aria-describedby="spendScale">
+                <div class="sim-scale" id="spendScale"><span>100만</span><span>550만</span><span>1,000만</span></div>
+              </div>
+
+              <div class="sim-field">
+                <div class="sim-field-top">
+                  <label for="dbRange">기존 월 평균 유효 DB</label>
+                  <output id="dbOut" class="sim-val">10<span class="u">건</span></output>
+                </div>
+                <input type="range" id="dbRange" min="3" max="30" step="1" value="10" aria-describedby="dbScale">
+                <div class="sim-scale" id="dbScale"><span>3건</span><span>16건</span><span>30건</span></div>
+              </div>
+
+              <div class="sim-field">
+                <span class="sim-field-label">비교할 패키지 <i class="sim-rec" id="simRec">베이직 추천 ①</i></span>
+                <div class="sim-tabs" role="group" aria-label="비교 패키지 선택">
+                  <button class="sim-tab" data-pkg="1" aria-pressed="false">① 정찰형</button>
+                  <button class="sim-tab is-active" data-pkg="2" aria-pressed="true">② 인센티브형</button>
+                  <button class="sim-tab" data-pkg="3" aria-pressed="false">③ 쉐어형</button>
+                </div>
+              </div>
+              <div class="sim-field">
+                <span class="sim-field-label">홈페이지 연동 <i class="sim-rec" id="simBuildRec">A · 추가비 없음</i></span>
+                <div class="sim-tabs" role="group" aria-label="홈페이지 연동 방식">
+                  <button class="sim-tab is-active" data-build-tab="a" aria-pressed="true">A 그대로</button>
+                  <button class="sim-tab" data-build-tab="b" aria-pressed="false">B 개편</button>
+                  <button class="sim-tab" data-build-tab="c" aria-pressed="false">C 신규제작</button>
+                </div>
+              </div>
+              <p class="sim-note">광고비 집행액은 본사 카드로 매체에 그대로 들어가므로, 비교는 <b>대행 수수료·운영비</b>만 대상으로 합니다.</p>
+              <div class="sim-facts">
+                <p><span class="fact-dot yes" aria-hidden="true"></span><b>포함</b> 대시보드 구독 · 추적 세팅 · 이탈 진단 · 상담 엑셀 연동</p>
+                <p><span class="fact-dot no" aria-hidden="true"></span><b>미포함</b> 광고비(본사 직결제) · 홈페이지 제작(1회성 · A안은 없음)</p>
+              </div>
+            </div>
+
+            <div class="sim-results">
+              <div class="sim-result-top">
+                <div class="res-cell">
+                  <span class="res-label">기존 대행사 수수료</span>
+                  <b class="res-value" id="resAgency">52.5<span class="u">만 원</span></b>
+                  <span class="res-sub" id="resAgencySub">광고비의 17.5% · 월 최소 60만 원</span>
+                </div>
+                <div class="res-cell is-main">
+                  <span class="res-label" id="resPkgLabel">창업레이더 ② 인센티브형</span>
+                  <b class="res-value" id="resOurs">150<span class="u">만 원</span></b>
+                  <span class="res-sub" id="resOursSub">기본료 70만 + 초과 20건 × 4만</span>
+                </div>
+              </div>
+
+              <div class="sim-saving" id="simSaving">
+                <span class="saving-label">월 절감액</span>
+                <b class="saving-value" id="resSave">− 0만 원</b>
+                <span class="saving-sub" id="resSaveSub">연 0만 원</span>
+                <p class="saving-note" id="resSaveNote">대행 수수료 대신 대시보드·추적 비용으로 청구됩니다.</p>
+              </div>
+
+              <div class="sim-bars" aria-hidden="true">
+                <div class="bar-row">
+                  <span class="bar-name">기존 대행사</span>
+                  <span class="bar-track"><i class="bar-fill bar-agency" id="barAgency"></i></span>
+                  <span class="bar-val" id="barAgencyVal">52.5만</span>
+                </div>
+                <div class="bar-row">
+                  <span class="bar-name">창업레이더</span>
+                  <span class="bar-track"><i class="bar-fill bar-ours" id="barOurs"></i></span>
+                  <span class="bar-val" id="barOursVal">150만</span>
+                </div>
+              </div>
+
+              <div class="sim-table-wrap">
+                <table class="sim-table">
+                  <thead><tr><th scope="col">패키지</th><th scope="col">월 비용</th><th scope="col">목표 DB 1건당</th></tr></thead>
+                  <tbody>
+                    <tr data-pkg-row="1"><th scope="row">① 정찰형</th><td id="t1">100만 원</td><td id="t1c">3.3만 원</td></tr>
+                    <tr data-pkg-row="2"><th scope="row">② 인센티브형</th><td id="t2">150만 원</td><td id="t2c">5.0만 원</td></tr>
+                    <tr data-pkg-row="3"><th scope="row">③ 쉐어형</th><td id="t3">50만 원~</td><td id="t3c">성사 건당 250만</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="sim-once" id="simOnce">
+                <div class="once-head">
+                  <span>1회성 비용 <i>월 이용료와 별도</i></span>
+                  <span class="once-tag" id="onceTag">별도 견적</span>
+                </div>
+                <div class="once-row"><span>초기 세팅비</span><b id="onceSetup">100~150만 원</b></div>
+                <div class="once-row"><span>홈페이지 제작·개편 <i id="onceBuildName">A 기존 그대로</i></span><b id="onceBuild">없음</b></div>
+                <div class="once-row is-total"><span>첫 달 예상 합계</span><b id="onceTotal">210~300만 원</b></div>
+                <p class="once-foot">3개월 약정 시 세팅비 50% 할인·면제 가능 · 광고비는 본사 카드 직결제</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="guard">
+            <p class="guard-title">계약서에 반드시 넣을 3가지</p>
+            <ul class="guard-list">
+              <li><b>유효 DB 정의</b> — 통화 연결 완료 + 가용자금 본사 기준 충족. 장난·결번·예산 미달 제외.</li>
+              <li><b>정산 시점</b> — 가맹비 쉐어는 계약 서명 시점인지, 개점 시점인지 명시.</li>
+              <li><b>세팅비 조건</b> — 3개월 약정 시 할인·면제 여부와 중도 해지 시 정산 방식.</li>
+            </ul>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============ 05 ROADMAP ============ -->
+      <section class="panel" id="panel-roadmap" role="tabpanel" aria-labelledby="tab-roadmap" data-panel="roadmap" hidden>
+        <div class="panel-head">
+          <p class="eyebrow">도입 일정 · ONBOARDING</p>
+          <h2>계약 후 1주 안에 열립니다.</h2>
+          <p class="lead">본사가 준비하실 것은 세 가지뿐입니다 — 홈페이지 관리자 권한, 최근 상담 엑셀, 결제용 사업자 카드.</p>
+        </div>
+
+        <ol class="road">
+          <li class="road-item">
+            <div class="road-marker"><span>D-1</span></div>
+            <div class="road-body">
+              <div class="road-head">
+                <h3>기존 홈페이지 · 상담 엑셀 점검</h3>
+                <span class="road-time">1일</span>
+              </div>
+              <p>상담 폼 구조, 필수 6항목이 실제로 수집되는지, <b>기존 페이지에 추적 스크립트를 심을 수 있는지</b>를 확인합니다. 결과에 따라 연동 방식이 갈립니다.</p>
+              <p class="road-branch">
+                <span class="rb"><b>A</b> 그대로 연동 가능</span>
+                <span class="rb"><b>B</b> 구조 보완 후 연동 <i>+50~150만</i></span>
+                <span class="rb"><b>C</b> 신규 상세페이지 필요 <i>+200~500만 · 2~3주</i></span>
+              </p>
+              <p class="road-need"><span>본사 준비</span>홈페이지 관리자 권한 · 최근 상담 엑셀 3개월</p>
+            </div>
+          </li>
+          <li class="road-item">
+            <div class="road-marker"><span>D+1</span></div>
+            <div class="road-body">
+              <div class="road-head">
+                <h3>UTM · JS 추적 스크립트 설치</h3>
+                <span class="road-time">1~2일</span>
+              </div>
+              <p>랜딩페이지에 스크립트를 심고, 상담 폼에 숨김 필드 8개를 추가합니다. 기존 디자인은 바뀌지 않습니다.</p>
+              <p class="road-need"><span>본사 준비</span>폼 수정 권한 또는 담당자 30분</p>
+            </div>
+          </li>
+          <li class="road-item">
+            <div class="road-marker"><span>D+2</span></div>
+            <div class="road-body">
+              <div class="road-head">
+                <h3>매체 세팅 · 본사 카드 직결제</h3>
+                <span class="road-time">1~2일</span>
+              </div>
+              <p>네이버·구글·메타·당근 캠페인을 표준 파라미터로 재세팅하고, 광고비 결제 수단을 본사 카드로 등록합니다.</p>
+              <p class="road-need"><span>본사 준비</span>사업자 카드 등록 · 매체 계정 접근</p>
+            </div>
+          </li>
+          <li class="road-item">
+            <div class="road-marker"><span>D+5</span></div>
+            <div class="road-body">
+              <div class="road-head">
+                <h3>대표님 전용 대시보드 오픈</h3>
+                <span class="road-time">1일</span>
+              </div>
+              <p>매체별 효율·키워드·이탈 구간·권역 지도가 한 화면에 열립니다. 사용법 20분 교육을 함께 진행합니다.</p>
+              <p class="road-need"><span>본사 준비</span>열람 계정 2~3개 (대표님·상담팀)</p>
+            </div>
+          </li>
+          <li class="road-item is-loop">
+            <div class="road-marker"><span>매주</span></div>
+            <div class="road-body">
+              <div class="road-head">
+                <h3>주간 최적화</h3>
+                <span class="road-time">계속</span>
+              </div>
+              <p>허수 매체·키워드는 끄고, 유효 DB가 나오는 채널로 예산을 옮깁니다. 주간 리포트는 대시보드 링크로 대체합니다.</p>
+              <p class="road-need"><span>본사 준비</span>없음 · 대시보드에서 직접 확인</p>
+            </div>
+          </li>
+        </ol>
+
+        <section class="block">
+          <div class="block-head">
+            <div>
+              <h2>첫 3개월 체크포인트</h2>
+              <p class="block-sub">무엇을 근거로 성과를 판단할지 미리 정해 둡니다.</p>
+            </div>
+          </div>
+          <div class="check-grid">
+            <div class="check-card">
+              <span class="check-when">1개월</span>
+              <strong>추적 정상화</strong>
+              <p>매체별 CPL이 끊김 없이 쌓이고, 상담 엑셀과 광고 데이터가 같은 캠페인명으로 붙는 상태.</p>
+            </div>
+            <div class="check-card">
+              <span class="check-when">2개월</span>
+              <strong>허수 차단</strong>
+              <p>CPL 상위 20% 매체·키워드 교체. 유효 DB 비율이 첫 달 대비 상승.</p>
+            </div>
+            <div class="check-card">
+              <span class="check-when">3개월</span>
+              <strong>DB 3배</strong>
+              <p>월 유효 DB 10건 → 30건. 첫 통화~계약 전환 기간이 수치로 확인되는 상태.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============ 06 FAQ ============ -->
+      <section class="panel" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq" data-panel="faq" hidden>
+        <div class="panel-head">
+          <p class="eyebrow">예상 질문 · FAQ</p>
+          <h2>미팅에서 가장 많이 나오는 다섯 가지.</h2>
+          <p class="lead">답변은 그대로 읽으셔도 됩니다. 영업자 모드에서는 <b>대응 화법</b>까지 함께 표시됩니다.</p>
+        </div>
+
+        <div class="sales-only pitch">
+          <div class="pitch-head">
+            <span class="sales-badge">영업자 모드</span>
+            <h3>30초 후킹 · 3단 피치</h3>
+          </div>
+          <div class="pitch-grid">
+            <div class="pitch-card">
+              <p class="pitch-tag">30초 후킹 · 콜드콜·카톡</p>
+              <p class="pitch-quote">“대표님, 가맹 모집 광고비 월 100~500만 원 쓰셔도 <b>네이버·구글·메타·당근 중 어디서 돈 있는 예비 점주가 들어오는지, 홈페이지 어느 페이지에서 나가는지</b> 실시간으로 안 보이는 경우가 많더라고요. 저희는 광고비에서 20% 떼지 않고, 그 화면을 대표님께 그대로 세팅해 드립니다. 10분만 화면 보시면서 설명드려도 될까요?”</p>
+            </div>
+            <div class="pitch-card">
+              <p class="pitch-tag">피치 1 · 문제 짚기</p>
+              <p class="pitch-quote">“월 300만 원 맡기셔도 월말 보고서 전엔 잘 쓰이는지 모르시잖아요. 상담사가 엑셀에 적은 창업 자금이 광고랑 연결이 안 되니까, 돈 없는 문의만 들어와도 광고를 못 고칩니다.”</p>
+            </div>
+            <div class="pitch-card">
+              <p class="pitch-tag">피치 2 · 솔루션</p>
+              <p class="pitch-quote">“추적 스크립트 한 줄이면 <b>지금 이 순간</b> 어디서 얼마 쓰고 몇 건 들어오는지, 고객이 창업비용 페이지에서 나가는지 바로 보입니다. 상담 엑셀의 자금·지역·월세가 지도와 통계로 바로 뜹니다.”</p>
+            </div>
+            <div class="pitch-card">
+              <p class="pitch-tag">피치 3 · 과금 제안</p>
+              <p class="pitch-quote">“광고비는 대표님 카드로 매체에 직접 결제하시고, 저희는 마진 안 남깁니다. 대신 기본료만 받고, 기존 10건을 <b>30건으로 늘렸을 때</b> 혹은 <b>계약이 성사될 때</b>만 성과를 나누는 구조로 가고 싶습니다.”</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq" id="faqList">
+          <details class="faq-item" open>
+            <summary>
+              <span class="faq-q">“네이버 수수료 0%라던데요?”</span>
+              <svg class="faq-chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 8l4.5 4.5L14.5 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-a">
+              <div class="answer answer-customer">
+                <p>맞습니다. 네이버 검색광고는 플랫폼이 대행사에 수수료를 주기 때문에 0%가 맞습니다. 다만 메타·구글·당근은 보통 15~20%를 떼고, 무엇보다 <b>홈페이지 이탈 추적과 상담 엑셀(창업자금) 연동 대시보드</b>는 일반 대행사가 해 드리지 않습니다. 저희는 그 ‘데이터 세팅과 유효 DB 증가’에 대한 비용만 받습니다.</p>
+              </div>
+              <div class="answer answer-sales">
+                <p class="ans-key">포인트 — 수수료 논쟁을 ‘데이터’로 옮긴다.</p>
+                <p>“맞습니다, 네이버는 0%죠. 그런데 대표님이 지금 궁금한 건 수수료율이 아니라 <b>어느 채널이 계약으로 이어지는지</b> 아닙니까. 메타·당근은 15~20%를 떼고도 그 화면은 안 줍니다. 저희는 수수료를 0으로 만들고, 대신 그 화면을 드리는 겁니다.”</p>
+                <p class="ans-extra">보조 자료: 04 견적 시뮬레이터에서 월 광고비 300만 원 기준 수수료 52.5만 원(최소 60만 원)을 보여 주고, 그 돈으로 무엇이 남는지 비교.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">“가맹비 50% 쉐어는 부담스러운데요?”</span>
+              <svg class="faq-chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 8l4.5 4.5L14.5 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-a">
+              <div class="answer answer-customer">
+                <p>충분히 그렇게 느끼실 수 있습니다. 대표님이 직접 상담·미팅까지 하신다면 50%는 과합니다. 그럴 땐 <b>월 기본료 + 유효 DB 구간 인센티브형</b>으로 가시거나, 저희가 1차 해피콜로 가용 자금을 검증하고 <b>계약 직전 미팅까지 세팅해 드리는 조건</b>일 때만 쉐어를 적용하시면 본사 리스크는 사실상 0입니다.</p>
+              </div>
+              <div class="answer answer-sales">
+                <p class="ans-key">포인트 — 50%를 밀지 말고 ②로 내려준다.</p>
+                <p>“당연히 부담스러우실 겁니다. 50%는 저희가 상담 세팅까지 다 할 때의 조건이고, 지금은 <b>월 60~80만 원 + 30건 돌파 시 인센티브</b>가 대표님 리스크가 가장 적습니다. 계약이 나면 그때 쉐어로 바꾸셔도 됩니다.”</p>
+                <p class="ans-extra">주의: 쉐어는 반드시 ‘계약 서명’과 ‘개점’ 중 정산 시점을 계약서에 못 박고 이야기할 것.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">“홈페이지·엑셀 수정이 번거롭지 않나요?”</span>
+              <svg class="faq-chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 8l4.5 4.5L14.5 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-a">
+              <div class="answer answer-customer">
+                <p>기존 홈페이지를 새로 만드실 필요 없습니다. 저희가 드리는 <b>스크립트 한 줄</b>만 심으면 바로 체류·이탈과 유입 매체가 잡히고, 상담사분들도 <b>쓰시던 엑셀 양식 그대로</b> 쓰시면 대시보드에 자동 반영되게 연결해 드립니다. 폼에는 보이지 않는 필드 8개만 추가되므로 신청 고객이 느끼는 차이는 없습니다.</p>
+              </div>
+              <div class="answer answer-sales">
+                <p class="ans-key">포인트 — ‘새로 만들지 않는다’를 먼저 말한다.</p>
+                <p>“홈페이지 손 안 대십니다. 스크립트 한 줄, 폼에 숨김 필드 여덟 개. 상담사분들은 지금 쓰시는 엑셀 그대로 쓰시면 됩니다. 설치에 필요한 건 관리자 권한 하나뿐이고, 저희가 다 합니다.”</p>
+                <p class="ans-extra">보조 자료: 05 도입 일정에서 본사 준비물이 세 가지뿐임을 보여 줄 것.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">“허수 DB만 늘어나면 어떡하나요?”</span>
+              <svg class="faq-chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 8l4.5 4.5L14.5 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-a">
+              <div class="answer answer-customer">
+                <p>그래서 저희 대시보드는 단순 문의 건수가 아니라 <b>‘본사가 원하는 창업 자금·지역에 맞는 유효 DB’</b>만 따로 카운트합니다. 허수 DB가 많이 나오는 매체(예: 메타 특정 소재)는 실시간으로 끄고, 유효 DB가 나오는 키워드·채널로 예산을 바로 옮깁니다. 유효 DB의 정의는 계약 전에 합의해 두므로, 정산 기준이 흔들리지 않습니다.</p>
+              </div>
+              <div class="answer answer-sales">
+                <p class="ans-key">포인트 — 정의를 계약서에 먼저 박는다.</p>
+                <p>“허수 걱정이 가장 현실적인 반론입니다. 그래서 저희는 <b>통화 연결 + 가용 자금 기준 충족</b>을 유효 DB로 정의하고 계약서에 먼저 적습니다. 대표님 기준에 안 맞는 문의는 애초에 과금되지 않습니다. 오히려 허수를 끄는 게 저희 수익에 유리합니다.”</p>
+                <p class="ans-extra">보조 자료: 03 추적 설계의 ‘단순 리드 vs 유효 DB’ 비교표를 펼쳐 보여 줄 것.</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q">“기존 홈페이지를 그대로 쓸 수 있나요?”</span>
+              <svg class="faq-chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 8l4.5 4.5L14.5 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-a">
+              <div class="answer answer-customer">
+                <p>먼저 확인할 것부터 말씀드리면, <b>지금 홈페이지를 그대로 쓰실 수 있는 경우가 많습니다.</b> 다만 기존 페이지에 추적 프로그램이 없거나, 상담 폼이 외부 결제·예약 도구로 빠져 있거나, 구조상 스크립트를 심을 수 없으면 그대로는 안 됩니다.</p>
+                <p>그래서 <b>현황 진단 단계에서 ‘스크립트·폼 연동 가능 여부’를 먼저 판정</b>합니다. ① 가능하면 <b>추가 제작비 0원</b>으로 연동하고, ② 구조만 손보면 되면 <b>보완·개편(별도 50~150만 원)</b>, ③ 기존 페이지를 쓸 수 없으면 <b>가맹 전용 상세페이지 신규 제작(별도 200~500만 원 수준)</b>으로 전환합니다. ②·③은 월 이용료와 별개인 1회성 비용이고, 견적서에 따로 표기됩니다.</p>
+              </div>
+              <div class="answer answer-sales">
+                <p class="ans-key">포인트 — ‘일단 견적서에 제작비를 숨기지 않는다’로 신뢰를 얻는다.</p>
+                <p>“홈페이지만 새로 만들자는 이야기가 아닙니다. 저희가 먼저 보는 건 <b>스크립트를 심을 수 있는지, 상담 폼이 살아 있는지</b>입니다. 그게 되면 추가 비용 없이 바로 시작합니다. 안 되면 그때만 B·C로 넘어가고, 금액은 미리 표로 보여 드립니다.”</p>
+                <p class="ans-extra">현장 대응: 노트북으로 04 견적의 연동 방식 A/B/C 카드를 띄우고, 첫 달 합계가 어떻게 달라지는지 보여 줄 것. 대표님이 가장 싫어하는 건 ‘나중에 붙는 비용’입니다.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="closing">
+          <div class="closing-copy">
+            <p class="eyebrow">NEXT STEP</p>
+            <h3>10분이면 판단하실 수 있습니다.</h3>
+            <p>지금 쓰시는 홈페이지 주소와 최근 상담 엑셀 한 장만 주시면, <b>지금 어디서 새고 있는지</b>를 표본으로 먼저 보여 드립니다.</p>
+          </div>
+          <div class="closing-acts">
+            <a class="link-btn solid" href="https://feelcow-dotcom.github.io/RCS/" target="_blank" rel="noopener">실시간 데모 먼저 보기</a>
+            <a class="link-btn" href="#panel-solution" data-jump="solution">추적 설계 다시 보기</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 섹션 이동 ============ -->
+      <nav class="pager" aria-label="이전·다음 섹션">
+        <button class="pager-btn" id="prevBtn">
+          <span class="pager-dir">← 이전</span>
+          <span class="pager-name" id="prevName">01 제안 요약</span>
+        </button>
+        <span class="pager-pos"><b id="posNow">01</b> / 06</span>
+        <button class="pager-btn is-next" id="nextBtn">
+          <span class="pager-dir">다음 →</span>
+          <span class="pager-name" id="nextName">02 시장 진단</span>
+        </button>
+      </nav>
+
+      <footer class="foot">
+        <p>창업레이더 · Franchise DB Radar — 가맹 모집 성과 추적 제안서 v1.0 (2026.12)</p>
+        <p>수치는 2026년 국내 프랜차이즈·퍼포먼스 마케팅 시세 조사 기준이며, 최종 단가와 범위는 계약 시 확정됩니다.</p>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
