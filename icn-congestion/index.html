@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>인천공항 T1·T2 출국장 혼잡도</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --surface: #ffffff;
+    --surface-2: #eef0f4;
+    --border: #dfe3ea;
+    --text: #111827;
+    --muted: #6b7280;
+    --accent: #0f172a;
+    --amber: #d97706;
+    --amber-bg: #fef3c7;
+    --green: #059669;
+    --green-bg: #d1fae5;
+    --red: #dc2626;
+    --red-bg: #fee2e2;
+    --blue: #2563eb;
+    --blue-bg: #dbeafe;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-2: #1b2434;
+      --border: #263145;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #facc15;
+      --amber: #fbbf24;
+      --amber-bg: rgba(251, 191, 36, 0.16);
+      --green: #34d399;
+      --green-bg: rgba(52, 211, 153, 0.16);
+      --red: #f87171;
+      --red-bg: rgba(248, 113, 113, 0.16);
+      --blue: #60a5fa;
+      --blue-bg: rgba(96, 165, 250, 0.16);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 16px 16px calc(28px + env(safe-area-inset-bottom));
+  }
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge-icn {
+    font-family: "Barlow Condensed", "JetBrains Mono", monospace;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: #111827;
+    color: #facc15;
+  }
+  h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .btn-refresh {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .btn-refresh:active { opacity: 0.7; }
+
+  .gps-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .gps-info { min-width: 0; }
+  .gps-title {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 2px;
+  }
+  .gps-sub {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.4;
+  }
+  .btn-gps {
+    border: none;
+    background: var(--blue);
+    color: #fff;
+    border-radius: 10px;
+    padding: 9px 13px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .btn-gps:disabled { opacity: 0.6; }
+
+  .seg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    background: var(--surface-2);
+    padding: 4px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+  }
+  .seg button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 10px 8px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .seg button.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+
+  .hero {
+    background: #111827;
+    color: #fff;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .hero-label {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 4px;
+  }
+  .hero-main {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .hero-main span { color: #facc15; }
+  .hero-sub {
+    font-size: 12px;
+    color: #d1d5db;
+    margin-top: 4px;
+  }
+  .hero-num {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 32px;
+    font-weight: 800;
+    color: #34d399;
+    white-space: nowrap;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 16px 2px 8px;
+  }
+  .section-title {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .section-note {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .gate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  @media (min-width: 600px) {
+    .gate-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  .gate-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px;
+  }
+  .gate-card.best {
+    border-color: var(--green);
+    box-shadow: 0 0 0 1px var(--green);
+  }
+  .gate-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .gate-name {
+    font-family: "Barlow Condensed", "Pretendard", sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+  }
+  .pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+  }
+  .pill.green { background: var(--green-bg); color: var(--green); }
+  .pill.amber { background: var(--amber-bg); color: var(--amber); }
+  .pill.red { background: var(--red-bg); color: var(--red); }
+  .pill.muted { background: var(--surface-2); color: var(--muted); }
+  .smart-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: var(--amber-bg);
+    color: var(--amber);
+    margin-left: 4px;
+    vertical-align: middle;
+  }
+  .smart-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--amber);
+    border-radius: 14px;
+    padding: 13px 14px;
+    margin-top: 12px;
+  }
+  .smart-title {
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 6px;
+  }
+  .smart-list {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+  .smart-note {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .gate-min {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .gate-min small {
+    font-family: "Pretendard", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 2px;
+  }
+  .gate-ppl {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .card-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+    margin-top: 10px;
+  }
+  .hour-row {
+    display: grid;
+    grid-template-columns: 62px 1fr 56px;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 0;
+    font-size: 12px;
+  }
+  .hour-row.now {
+    font-weight: 700;
+    color: var(--blue);
+  }
+  .bar-track {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--blue);
+  }
+  .hour-row.now .bar-fill { background: var(--amber); }
+  .hour-val {
+    text-align: right;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+  }
+  .hall-pills {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .hall-item {
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+  }
+  .hall-item .k { font-size: 11px; color: var(--muted); }
+  .hall-item .v { font-family: "JetBrains Mono", monospace; font-size: 16px; font-weight: 800; margin-top: 2px; }
+  .footer-note {
+    margin-top: 14px;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">
+      <span class="badge-icn">ICN</span>
+      <h1>인천공항 출국장 혼잡도</h1>
+    </div>
+    <button class="btn-refresh" id="refreshBtn" type="button">↻ 새로고침</button>
+  </div>
+
+  <div class="gps-card">
+    <div class="gps-info">
+      <div class="gps-title" id="gpsStatus">현재 터미널을 자동 확인해 보세요</div>
+      <div class="gps-sub" id="gpsSub">버튼을 누르면 GPS로 T1·T2 중 가까운 곳을 잡습니다.</div>
+    </div>
+    <button class="btn-gps" id="gpsBtn" type="button">📍 GPS 감지</button>
+  </div>
+
+  <div class="seg">
+    <button type="button" id="tabT2" class="active">제2여객터미널 (T2)</button>
+    <button type="button" id="tabT1">제1여객터미널 (T1)</button>
+  </div>
+
+  <div id="content"></div>
+
+  <div class="footer-note" id="footerNote">
+    데이터: 인천국제공항공사 공공데이터포털 · T2는 1분 단위 실시간 대기시간, T1은 시간대별 출국 예상 승객 기준입니다. 10분마다 자동 갱신됩니다.
+  </div>
+  <div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);">
+    <span style="font-weight:700;color:var(--text);">개발자 _ Jee</span>
+    <span>ICN T1 · T2</span>
+  </div>
+</div>
+
+<script>
+const T1_COORD = { lat: 37.4492, lon: 126.4505 };
+const T2_COORD = { lat: 37.4682, lon: 126.4338 };
+
+let stateData = window.initialData || { current_hour: new Date().getHours(), t2: { gates: [], hourly: [] }, t1: { hourly: [] } };
+let activeTerm = localStorage.getItem("icn_active_term") || "T2";
+
+function distKm(lat1, lon1, lat2, lon2) {
+  const R = 6371;
+  const dLat = (lat2 - lat1) * Math.PI / 180;
+  const dLon = (lon2 - lon1) * Math.PI / 180;
+  const a = Math.sin(dLat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLon/2)**2;
+  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
+function isGateOpen(hoursStr, curHour) {
+  if (!hoursStr || hoursStr === "00:00~24:00") return true;
+  const nowMin = curHour * 60 + new Date().getMinutes();
+  const [s, e] = hoursStr.split("~");
+  const [sh, sm] = s.split(":").map(Number);
+  const [eh, em] = e.split(":").map(Number);
+  return nowMin >= (sh * 60 + sm) && nowMin <= (eh * 60 + em);
+}
+
+function statusPill(waitMin, open) {
+  if (!open) return { cls: "muted", label: "미운영" };
+  if (waitMin <= 10) return { cls: "green", label: "원활" };
+  if (waitMin <= 20) return { cls: "amber", label: "보통" };
+  return { cls: "red", label: "혼잡" };
+}
+
+function render() {
+  document.getElementById("tabT2").classList.toggle("active", activeTerm === "T2");
+  document.getElementById("tabT1").classList.toggle("active", activeTerm === "T1");
+  const box = document.getElementById("content");
+  const curH = stateData.current_hour ?? new Date().getHours();
+
+  if (activeTerm === "T2") {
+    const t2 = stateData.t2 || {};
+    const gates = t2.gates || [];
+    const openGates = gates.filter(g => isGateOpen(g.hours, curH));
+    const best = (openGates.length ? openGates : gates).slice().sort((a, b) => a.wait_min - b.wait_min || a.people - b.people)[0];
+
+    let html = "";
+    if (best) {
+      html += `
+        <div class="hero">
+          <div>
+            <div class="hero-label">T2 실시간 추천 (${t2.ref_time || "방금"} 기준)</div>
+            <div class="hero-main">지금 가장 빠른 곳: <span>${best.gate}</span></div>
+            <div class="hero-sub">대기 인원 ${best.people}명 · 운영 ${best.hours}</div>
+          </div>
+          <div class="hero-num">${best.wait_min}<span style="font-size:16px;margin-left:2px;">분</span></div>
+        </div>
+      `;
+    }
+
+    const h1 = gates.filter(g => g.hall === "1");
+    const h2 = gates.filter(g => g.hall === "2");
+
+    html += `<div class="section-head"><span class="section-title">1번 출국장 (A·B·C·D)</span><span class="section-note">00:00~24:00 상시 운영</span></div>`;
+    html += `<div class="gate-grid">` + h1.map(g => gateCard(g, true, best && best.gate === g.gate)).join("") + `</div>`;
+
+    html += `<div class="section-head"><span class="section-title">2번 출국장 (A·B·C·D)</span><span class="section-note">05:30~19:00 운영</span></div>`;
+    html += `<div class="gate-grid">` + h2.map(g => gateCard(g, isGateOpen(g.hours, curH), best && best.gate === g.gate)).join("") + `</div>`;
+
+    html += `
+      <div class="smart-box">
+        <div class="smart-title">✨ T2 스마트패스 전용 출국장 (3층)</div>
+        <div class="smart-list">
+          • <strong>1D 출국장</strong> (24시간 운영 · 새벽 출국 시 이용 가능)<br/>
+          • <strong>2C · 2D 출국장</strong> (05:30~19:00 운영)
+        </div>
+        <div class="smart-note">바닥 노란색 안내선을 따라가세요. 사전 안면등록자 전용(아시아나·대한항공 등은 체크인 시 탑승권 자동 등록).</div>
+      </div>
+    `;
+
+    const hourly = t2.hourly || [];
+    if (hourly.length) {
+      const maxT = Math.max(...hourly.map(x => x.total), 1);
+      const focus = hourly.filter(x => {
+        const h = parseInt(x.slot.slice(0, 2), 10);
+        return h >= Math.max(0, curH - 1) && h <= Math.min(23, curH + 5);
+      });
+      html += `<div class="section-head"><span class="section-title">시간대별 출국 예상 승객 (T2)</span><span class="section-note">현재~이후 5시간</span></div>`;
+      html += `<div class="card-box">` + focus.map(x => {
+        const h = parseInt(x.slot.slice(0, 2), 10);
+        const pct = Math.round((x.total / maxT) * 100);
+        return `<div class="hour-row ${h === curH ? "now" : ""}">
+          <div>${x.slot}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+          <div class="hour-val">${x.total.toLocaleString()}명</div>
+        </div>`;
+      }).join("") + `</div>`;
+    }
+    box.innerHTML = html;
+  } else {
+    const t1 = stateData.t1 || {};
+    const hourly = t1.hourly || [];
+    const curRow = hourly.find(x => parseInt(x.slot.slice(0, 2), 10) === curH) || hourly[0];
+    let html = `
+      <div class="hero">
+        <div>
+          <div class="hero-label">T1 출국장 예상 혼잡도</div>
+          <div class="hero-main">${curRow ? `지금(${curRow.slot}) 예상 <span>${curRow.total.toLocaleString()}명</span>` : "시간대별 승객 예고"}</div>
+          <div class="hero-sub">1터미널은 게이트 실시간 대기가 미공개되어 시간대별 예상 승객으로 안내합니다.</div>
+        </div>
+      </div>
+    `;
+    if (curRow && curRow.halls) {
+      html += `<div class="section-head"><span class="section-title">현재 시간대(${curRow.slot}) 출국장별 예상</span><span class="section-note">오늘 최대 ${t1.peak_slot || "-"} (${t1.peak_count || "-"}명)</span></div>`;
+      html += `<div class="hall-pills">` + curRow.halls.map((v, i) => `
+        <div class="hall-item"><div class="k">출국장 ${i + 1}</div><div class="v">${v.toLocaleString()}</div></div>
+      `).join("") + `</div>`;
+    }
+    html += `
+      <div class="smart-box">
+        <div class="smart-title">✨ T1 스마트패스 전용 출국장 (3층)</div>
+        <div class="smart-list">
+          • <strong>2번 출국장 (서편)</strong><br/>
+          • <strong>5번 출국장 (동편)</strong>
+        </div>
+        <div class="smart-note">바닥 노란색 안내선을 따라가세요. 스마트패스 사전 여권·안면등록자 전용입니다.</div>
+      </div>
+    `;
+    if (hourly.length) {
+      const maxT = Math.max(...hourly.map(x => x.total), 1);
+      const focus = hourly.filter(x => {
+        const h = parseInt(x.slot.slice(0, 2), 10);
+        return h >= Math.max(0, curH - 1) && h <= Math.min(23, curH + 5);
+      });
+      html += `<div class="section-head"><span class="section-title">시간대별 출국 예상 승객 (T1)</span><span class="section-note">오늘 합계 ${t1.total_est || "-"}명</span></div>`;
+      html += `<div class="card-box">` + focus.map(x => {
+        const h = parseInt(x.slot.slice(0, 2), 10);
+        const pct = Math.round((x.total / maxT) * 100);
+        return `<div class="hour-row ${h === curH ? "now" : ""}">
+          <div>${x.slot}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+          <div class="hour-val">${x.total.toLocaleString()}명</div>
+        </div>`;
+      }).join("") + `</div>`;
+    }
+    box.innerHTML = html;
+  }
+}
+
+function gateCard(g, open, isBest) {
+  const st = statusPill(g.wait_min, open);
+  const isSmart = ["출국장1 D", "출국장2 C", "출국장2 D"].includes(g.gate);
+  return `
+    <div class="gate-card ${isBest ? "best" : ""}">
+      <div class="gate-top">
+        <span class="gate-name">${g.gate}${isSmart ? '<span class="smart-tag">스마트</span>' : ''}</span>
+        <span class="pill ${st.cls}">${st.label}</span>
+      </div>
+      <div class="gate-min">${open ? `${g.wait_min}<small>분</small>` : `<span style="color:var(--muted);font-size:18px;">운영전</span>`}</div>
+      <div class="gate-ppl">${open ? `대기 ${g.people}명` : g.hours}</div>
+    </div>
+  `;
+}
+
+async function refreshLive() {
+  const btn = document.getElementById("refreshBtn");
+  btn.textContent = "불러오는 중...";
+  btn.disabled = true;
+  try {
+    const res = await fetch("https://raw.githubusercontent.com/feelcow-dotcom/RCS/data/congestion.json?t=" + Date.now(), { cache: "no-store" });
+    if (res.ok) {
+      stateData = await res.json();
+      render();
+      if (stateData.fetched_at) {
+        document.getElementById("footerNote").textContent =
+          `마지막 갱신 ${stateData.fetched_at} · 데이터: 인천국제공항공사 공공데이터포털 (T2 1분 단위 / T1 시간대별 예고)`;
+      }
+    }
+  } finally {
+    btn.textContent = "↻ 새로고침";
+    btn.disabled = false;
+  }
+}
+
+document.getElementById("tabT2").addEventListener("click", () => {
+  activeTerm = "T2";
+  localStorage.setItem("icn_active_term", "T2");
+  render();
+});
+document.getElementById("tabT1").addEventListener("click", () => {
+  activeTerm = "T1";
+  localStorage.setItem("icn_active_term", "T1");
+  render();
+});
+document.getElementById("refreshBtn").addEventListener("click", refreshLive);
+
+document.getElementById("gpsBtn").addEventListener("click", () => {
+  const status = document.getElementById("gpsStatus");
+  const sub = document.getElementById("gpsSub");
+  if (!navigator.geolocation) {
+    status.textContent = "위치 기능을 사용할 수 없어요";
+    return;
+  }
+  status.textContent = "현재 위치 확인 중...";
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      const { latitude, longitude } = pos.coords;
+      const d1 = distKm(latitude, longitude, T1_COORD.lat, T1_COORD.lon);
+      const d2 = distKm(latitude, longitude, T2_COORD.lat, T2_COORD.lon);
+      const near = d2 <= d1 ? "T2" : "T1";
+      const nearDist = Math.min(d1, d2);
+      activeTerm = near;
+      localStorage.setItem("icn_active_term", near);
+      if (nearDist <= 5) {
+        status.textContent = near === "T2" ? "📍 제2여객터미널(T2) 근처예요" : "📍 제1여객터미널(T1) 근처예요";
+      } else {
+        status.textContent = `📍 현재 공항에서 약 ${nearDist.toFixed(1)}km (${near} 기준 표시)`;
+      }
+      sub.textContent = `T1까지 ${d1.toFixed(1)}km · T2까지 ${d2.toFixed(1)}km`;
+      render();
+    },
+    () => {
+      status.textContent = "위치 권한이 거부되었거나 잡히지 않았어요";
+      sub.textContent = "위 T1·T2 버튼으로 직접 전환할 수 있습니다.";
+    },
+    { enableHighAccuracy: true, timeout: 8000 }
+  );
+});
+
+setInterval(() => { refreshLive(); }, 5 * 60 * 1000);
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") refreshLive();
+});
+
+refreshLive();
+</script>
+</body>
+</html>

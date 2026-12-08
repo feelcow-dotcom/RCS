@@ -1,0 +1,36 @@
+name: icn-congestion
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icn-congestion
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 혼잡도 수집
+        run: python icn-congestion/scripts/collect.py
+      - name: data 브랜치에 올리기
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          F=icn-congestion/data/congestion.json
+          git config user.name "icn-congestion-bot"
+          git config user.email "actions@users.noreply.github.com"
+          BLOB=$(git hash-object -w "$F")
+          TREE=$(printf '100644 blob %s\tcongestion.json\n' "$BLOB" | git mktree)
+          COMMIT=$(git commit-tree "$TREE" -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST")
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$COMMIT:refs/heads/data"
