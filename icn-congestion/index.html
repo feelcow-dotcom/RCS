@@ -557,13 +557,14 @@ async function refreshLive() {
   btn.textContent = "불러오는 중...";
   btn.disabled = true;
   try {
-    const res = await fetch("https://raw.githubusercontent.com/feelcow-dotcom/RCS/data/congestion.json?t=" + Date.now(), { cache: "no-store" });
+    const res = await fetch("https://raw.githubusercontent.com/feelcow-dotcom/RCS/data/icn-congestion/congestion.json?t=" + Date.now(), { cache: "no-store" });
     if (res.ok) {
       stateData = await res.json();
       render();
       if (stateData.fetched_at) {
+        const d = stateData.fetched_date || "";
         document.getElementById("footerNote").textContent =
-          `마지막 갱신 ${stateData.fetched_at} · 데이터: 인천국제공항공사 공공데이터포털 (T2 1분 단위 / T1 시간대별 예고)`;
+          `마지막 갱신 ${d} ${stateData.fetched_at} · 데이터: 인천국제공항공사 공공데이터포털 (T2 1분 단위 / T1 시간대별 예고)`;
       }
     }
   } finally {
