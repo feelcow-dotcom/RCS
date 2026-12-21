@@ -557,7 +557,13 @@ async function refreshLive() {
   btn.textContent = "불러오는 중...";
   btn.disabled = true;
   try {
-    const res = await fetch("https://raw.githubusercontent.com/feelcow-dotcom/RCS/data/icn-congestion/congestion.json?t=" + Date.now(), { cache: "no-store" });
+    let res = await fetch("https://api.github.com/repos/feelcow-dotcom/RCS/contents/icn-congestion/congestion.json?ref=data&t=" + Date.now(), {
+      headers: { "Accept": "application/vnd.github.raw+json" },
+      cache: "no-store"
+    });
+    if (!res.ok) {
+      res = await fetch("https://raw.githubusercontent.com/feelcow-dotcom/RCS/data/icn-congestion/congestion.json?t=" + Date.now(), { cache: "no-store" });
+    }
     if (res.ok) {
       stateData = await res.json();
       render();
